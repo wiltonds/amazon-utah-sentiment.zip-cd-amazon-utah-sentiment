@@ -1,0 +1,8 @@
+{
+  "tfidf": {
+    "accuracy": 0.805
+  },
+  "word2vec": {
+    "accuracy": 0.65
+  }
+}
